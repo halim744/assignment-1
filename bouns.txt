@@ -1,0 +1,23 @@
+function createCounter(num) {
+    let current = num
+    return {
+        increment() {
+            current++;
+            return current
+        },
+        decrement() {
+            current--;
+            return current;
+        },
+        reset() {
+            current = num;
+            return current;
+        }
+
+    }
+}
+let counter=createCounter(10);
+console.log(counter.decrement());
+console.log(counter.decrement());
+console.log(counter.increment());
+console.log(counter.reset());
